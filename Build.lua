@@ -1,5 +1,4 @@
--- premake5.lua
-workspace "New Project"
+workspace "Behold"
    architecture "x64"
    configurations { "Debug", "Release", "Dist" }
    startproject "App"
